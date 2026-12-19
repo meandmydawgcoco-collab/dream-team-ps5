@@ -1,5 +1,11 @@
 # Dream Team PC for PS5
 
+> [!WARNING]
+> **NEVER run random, untrusted PowerShell scripts from strangers.** Not from issues, comments, Discord or videos.
+> A command like `iex (irm ...)` downloads and runs a program from someone else's site, and can take over your PC.
+> This project never asks you to paste one: the only PowerShell it uses is in its own files and releases.
+> If a comment tells you to run one, don't, and report it.
+
 Mario & Luigi: Dream Team (3DS) on a jailbroken PS5, with the
 [Dream Team PC](https://github.com/meandmydawgcoco-collab/dream-team-pc) features: the smart
 layout (the screens follow the game, giant battles shown as one wide picture), the controller menu

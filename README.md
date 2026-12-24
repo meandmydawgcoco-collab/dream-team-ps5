@@ -33,6 +33,8 @@ Tested on one PS5 (jailbroken, homebrew installed to `/data/homebrew/PPSA93170`)
   Zeekeeper and the final one), eight real-world areas and eight Dream World areas, each reached
   with the controller menu's test spots. No crash or error in any of them, and each matched the
   PC version.
+- **Up to true 4K** (Resolution 9x in the menu): about 58 to 60 frames a second at all 21 of those places, with a
+  short hitch when a new area loads. 5x (1200p) is the default.
 - DualSense controls, rumble and the light bar (Luigi's green on the field, red in battles, purple
   in giant battles).
 

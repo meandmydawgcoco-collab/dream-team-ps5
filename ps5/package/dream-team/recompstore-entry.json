@@ -3,7 +3,7 @@
   "name": "Mario & Luigi: Dream Team PC",
   "kind": "community",
   "author": "meandmydawgcoco-collab",
-  "version": "0.1.0",
+  "version": "0.2.0",
   "blurb": "Bring your own game. Built on Zakuro.",
   "needs": "Your own decrypted 3DS game, and its PS5 file made on a PC.",
   "source": {
